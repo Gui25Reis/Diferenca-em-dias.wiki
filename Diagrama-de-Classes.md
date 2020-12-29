@@ -1,5 +1,6 @@
 # GUIA
-<table>
+
+<table align="center" style="margin: 0px auto;">
     <tr>
         <th colspan="2">GUIA</th>
     </tr>
