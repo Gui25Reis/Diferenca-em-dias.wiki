@@ -5,41 +5,41 @@
         <th colspan="2">GUIA</th>
     </tr>
     <tr>
-        <th colspan="2"><a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#diagrama">1. Diagrama</a></th>
+        <th colspan="2"><a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#diagrama">1. Diagrama</a></th>
     </tr>
     <tr>
         <td><b>Diagrama</b></td>
         <td>Relacionamento entra cada uma das classes.</td>
     </tr>
     <tr>
-        <th colspan="2"><a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#dicion%C3%A1rio">2. Dicionário</a></th>
+        <th colspan="2"><a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#dicion%C3%A1rio">2. Dicionário</a></th>
     </tr>
     <tr>
         <th>Classe</th>
         <th>Objetivo</th>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-dif_emdias">Dif_emDias</a></td>
+        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-dif_emdias">Dif_emDias</a></td>
         <td>Fazer o cálculo de dias entre duas datas. </td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-language">Language</a></td>
+        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-language">Language</a></td>
         <td>Definir o texto e o idioma mostrado. </td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_home">Gui_home</a></td>
+        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_home">Gui_home</a></td>
         <td>Cria a área principal da Interface. </td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_config">Gui_config</a></td>
+        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_config">Gui_config</a></td>
         <td>Cria a página de configuração da Interface. </td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_popup">Gui_popup</a></td>
+        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_popup">Gui_popup</a></td>
         <td>Criar o PopUp de aviso. </td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_main">Gui_main</a></td>
+        <td> <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_main">Gui_main</a></td>
         <td>Criação da janela principal e também onde junta as outras janelas. </td>
     </tr>
 </table>
@@ -165,7 +165,7 @@ Classe filha de [QtWidgets.QWidget](https://doc.qt.io/qt-5/qwidget.html) da bibl
     <tr>
         <td rowspan="10">Atributos</td>
         <td>lg</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-language">Language</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-language">Language</a>.</td>
     </tr>
     <tr>
         <td>txts</td>
@@ -177,7 +177,7 @@ Classe filha de [QtWidgets.QWidget](https://doc.qt.io/qt-5/qwidget.html) da bibl
     </tr>
     <tr>
         <td>calculo</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-dif_emDias">Dif_emDias</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-dif_emDias">Dif_emDias</a>.</td>
     </tr>
     <tr>
         <td>lb_Inicial</td>
@@ -268,7 +268,7 @@ Classe filha de [QtWidgets.QWidget](https://doc.qt.io/qt-5/qwidget.html) da bibl
     <tr>
         <td rowspan="11">Atributos</td>
         <td>lg</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-language">Language</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-language">Language</a>.</td>
     </tr>
     <tr>
         <td>txts</td>
@@ -367,7 +367,7 @@ Classe filha de [QMessageBox](https://doc.qt.io/qt-5/qmessagebox.html) da biblio
     <tr>
         <td rowspan="4">Atributos</td>
         <td>lg</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-language">Language</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-language">Language</a>.</td>
     </tr>
     <tr>
         <td>txts</td>
@@ -422,19 +422,19 @@ Classe filha de [QtWidgets.QMainWindow](https://doc.qt.io/qt-5/qmainwindow.html)
     <tr>
         <td rowspan="12">Atributos</td>
         <td>home</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_home">Gui_home</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_home">Gui_home</a>.</td>
     </tr>
     <tr>
         <td>config</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_config">Gui_config</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_config">Gui_config</a>.</td>
     </tr>
     <tr>
         <td>popup</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-gui_popup">Gui_popup</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-gui_popup">Gui_popup</a>.</td>
     </tr>
     <tr>
         <td>lg</td>
-        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/_new#classe-language">Language</a>.</td>
+        <td>Objeto instanciado da classe <a href="https://github.com/Gui25Reis/DIferenca-de-datas-em-dias/wiki/Diagrama-de-Classes#classe-language">Language</a>.</td>
     </tr>
     <tr>
         <td>txts</td>
