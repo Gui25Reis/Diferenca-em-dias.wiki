@@ -1,4 +1,4 @@
-# Home
+# Bem vindo!
 Bem vindo a wiki do projeto de Diferença em Dias!
 
 Toda documentação do projeto estará por aqui, sinta-se livre pra dar uma olhada. Caso tenha alguma dúvida e a documentação não ajudou é só entrar em contato pelo e-mail no meu [perfil](https://github.com/Gui25Reis). Sempre a disposição para ajudar! :)
